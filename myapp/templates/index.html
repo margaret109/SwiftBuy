@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage-SwiftBuy</title>
+    
+{% load static %}
+
+<style>
+
+h1{
+text-align: center;
+font-size: 40px;
+background-color: black;
+color: azure;
+line-height: 100px;
+
+}
+
+h2{
+    text-align: center;
+    text-decoration: underline;
+}
+img{
+    width: 250px;
+    height: 200px;
+}
+
+
+</style>
+
+</head>
+<body>
+
+  
+    <h1>SwiftBuy</h1>
+
+            <a href="{% url 'about' %}">About</a>
+            
+            <a href="{% url 'products' %}">Products</a>
+   
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Reiciendis cum ad corrupti tempore et voluptates magnam possimus esse itaque vero, error placeat, sed earum omnis eum est dignissimos veniam ratione!
+    Maiores dicta voluptate officia veritatis numquam perferendis unde, consectetur, sequi consequatur soluta aliquam! Quibusdam eligendi dolores adipisci. Voluptas dicta vitae dolores maiores reiciendis modi sequi iste sint amet! Reprehenderit, laboriosam.
+    Consequatur voluptatum pariatur officia nisi voluptates possimus vero omnis numquam eum soluta quae, accusantium sint. Eius, quis. Dolorem, beatae quia? Commodi odit veniam deleniti, rerum voluptate earum? Dolores, quae itaque!</p>
+    
+   <h2>Our Products</h2>
+   <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem tempore aspernatur quam impedit. Est ducimus magnam velit ipsa doloribus sunt necessitatibus quos dolores dolorum placeat. Voluptates quas ex minima amet.</p>
+
+<img src="{% static 'images/watch1.png' %}" alt="">
+<img src="{% static 'images/watch2.png' %}" alt="">
+<img src="{% static 'images/watch3.png' %}" alt="">
+<img src="{% static 'images/watch4.png' %}" alt="">
+<img src="{% static 'images/watch5.png' %}" alt="">
+<img src="{% static 'images/watch6.png' %}" alt="">
+
+
+
+
+</body>
+</html>
